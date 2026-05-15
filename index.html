@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>El mundo en tus manos</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0d1b2a;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#0077b6,#00b4d8);
+padding:30px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:2.2rem;
+}
+
+header p{
+margin-top:10px;
+font-style:italic;
+}
+
+nav{
+display:flex;
+overflow-x:auto;
+gap:10px;
+padding:10px;
+background:#14213d;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+background:#1f4068;
+padding:10px 15px;
+border-radius:10px;
+white-space:nowrap;
+}
+
+.container{
+width:95%;
+margin:auto;
+padding:20px 0;
+}
+
+.section{
+background:#1b263b;
+margin-bottom:30px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.section img{
+width:100%;
+display:block;
+object-fit:cover;
+}
+
+.content{
+padding:20px;
+}
+
+h2{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.example{
+background:#243b55;
+padding:15px;
+border-left:5px solid #00d4ff;
+margin:15px 0;
+border-radius:10px;
+}
+
+.curioso{
+background:#2a9d8f;
+padding:12px;
+border-radius:10px;
+margin-top:15px;
+}
+
+.video-container{
+max-width:320px;
+margin:auto;
+}
+
+.video-container iframe{
+width:100%;
+height:180px;
+border:none;
+border-radius:10px;
+}
+
+.quiz{
+margin-top:20px;
+background:#243b55;
+padding:15px;
+border-radius:10px;
+}
+
+.quiz button{
+margin-top:10px;
+margin-right:10px;
+padding:10px;
+border:none;
+border-radius:10px;
+background:#00b4d8;
+color:white;
+cursor:pointer;
+}
+
+.quiz button:hover{
+background:#0077b6;
+}
+
+.result{
+margin-top:10px;
+font-weight:bold;
+}
+
+.resources img{
+margin-top:15px;
+border-radius:15px;
+}
+
+.news-card{
+background:#243b55;
+padding:15px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+footer{
+background:#14213d;
+padding:20px;
+text-align:center;
+margin-top:30px;
+}
+
+@media(min-width:768px){
+
+.section{
+display:flex;
+}
+
+.section img{
+width:40%;
+}
+
+.content{
+width:60%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>El mundo en tus manos</h1>
+<p>Un clic al mundo</p>
+</header>
+
+<nav>
+<a href="#general">General</a>
+<a href="#economica">Economica</a>
+<a href="#cultural">Cultural</a>
+<a href="#tecnologica">Tecnologica</a>
+<a href="#politica">Politica</a>
+<a href="#ventajas">Ventajas</a>
+<a href="#recursos">Recursos</a>
+<a href="#noticias">Noticias</a>
+</nav>
+
+<div class="container">
+
+<!-- GENERAL -->
+
+<section class="section" id="general">
+
+<img src="https://www.webyempresas.com/wp-content/uploads/2019/12/globalizacion.jpg" 
+alt="Globalizacion General">
+
+<div class="content">
+
+<h2>Globalizacion General</h2>
+
+<p>
+La globalizacion es el proceso mediante el cual los paises del mundo se conectan cada vez mas a traves de la economia, la tecnologia, la cultura y la comunicacion, permitiendo el intercambio de ideas, productos y costumbres entre diferentes lugares del planeta.
+</p>
+
+<div class="example">
+<b>Ejemplo:</b> Personas de diferentes paises pueden conectarse, compartir informacion, comprar productos y conocer otras culturas gracias al comercio y la tecnologia.
+</div>
+
+<p>
+Esto significa que el mundo esta cada vez mas interconectado.
+</p>
+
+<div class="curioso">
+?? Dato curioso: Gracias a la globalizacion, hoy en dia una persona puede comer sushi de Japon, escuchar musica de Corea y usar un celular fabricado con piezas de varios paises, todo en un mismo dia.
+</div>
+
+<br>
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/HyMa2Zz1jQ0"></iframe>
+</div>
+
+<div class="quiz">
+<h3>Mini Quiz</h3>
+
+<p>¿Que permite la globalizacion?</p>
+
+<button onclick="respuesta('r1',true)">Conectar paises</button>
+<button onclick="respuesta('r1',false)">Separar paises</button>
+
+<div id="r1" class="result"></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ECONOMICA -->
+
+<section class="section" id="economica">
+
+<img src="https://elordenmundial.com/wp-content/uploads/2021/09/globalizacion-politica-internacional-economia.jpg" 
+alt="Globalizacion Economica">
+
+<div class="content">
+
+<h2>Globalizacion Economica</h2>
+
+<p>
+La globalizacion economica es el proceso por el cual las economias de diferentes paises se conectan mediante el comercio, las inversiones y las empresas internacionales, permitiendo la compra y venta de productos y servicios en todo el mundo.
+</p>
+
+<div class="example">
+<b>Ejemplo:</b> Una empresa de Colombia vende cafe en otros paises como Estados Unidos o Japon.
+</div>
+
+<div class="curioso">
+?? Dato curioso: Muchas marcas internacionales fabrican sus productos en diferentes paises para venderlos en todo el mundo.
+</div>
+
+<br>
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/vYLhGmbGvXU"></iframe>
+</div>
+
+<div class="quiz">
+
+<h3>Mini Quiz</h3>
+
+<p>¿Que caracteriza a la globalizacion economica?</p>
+
+<button onclick="respuesta('r2',true)">El comercio internacional</button>
+<button onclick="respuesta('r2',false)">El aislamiento economico</button>
+
+<div id="r2" class="result"></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CULTURAL -->
+
+<section class="section" id="cultural">
+
+<img src="https://aprendehistoria.net/wp-content/uploads/2024/07/pexels-olly-3769138.jpg" 
+alt="Globalizacion Cultural">
+
+<div class="content">
+
+<h2>Globalizacion Cultural</h2>
+
+<p>
+La globalizacion cultural es el proceso mediante el cual las costumbres, tradiciones, musica, comida y formas de vida de diferentes paises se comparten y se expanden por todo el mundo gracias a la comunicacion y los medios tecnologicos.
+</p>
+
+<div class="example">
+<b>Ejemplo:</b> La musica coreana, como el K-pop, es escuchada por jovenes de muchos paises del mundo.
+</div>
+
+<div class="curioso">
+?? Dato curioso: Comidas como la pizza italiana o el sushi japones son populares en muchos paises fuera de su lugar de origen.
+</div>
+
+<br>
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/28cPWCQ9rg8"></iframe>
+</div>
+
+<div class="quiz">
+
+<h3>Mini Quiz</h3>
+
+<p>¿Que se comparte en la globalizacion cultural?</p>
+
+<button onclick="respuesta('r3',true)">Tradiciones</button>
+<button onclick="respuesta('r3',false)">Solo dinero</button>
+
+<div id="r3" class="result"></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- TECNOLOGICA -->
+
+<section class="section" id="tecnologica">
+
+<img src="https://www.webyempresas.com/wp-content/uploads/2019/12/globalizacion.jpg" 
+alt="Globalizacion Tecnologica">
+
+<div class="content">
+
+<h2>Globalizacion Tecnologica</h2>
+
+<p>
+La globalizacion tecnologica es el proceso mediante el cual la tecnologia y la informacion se comparten rapidamente entre paises, facilitando la comunicacion, el acceso al conocimiento y el desarrollo de nuevas herramientas a nivel mundial.
+</p>
+
+<div class="example">
+<b>Ejemplo:</b> Personas de diferentes paises pueden comunicarse al instante por medio de redes sociales o videollamadas.
+</div>
+
+<div class="curioso">
+?? Dato curioso: Internet permite que personas de diferentes continentes se comuniquen en segundos.
+</div>
+
+<br>
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/Xqe5rR7XACw"></iframe>
+</div>
+
+<div class="quiz">
+
+<h3>Mini Quiz</h3>
+
+<p>¿Que herramienta es clave?</p>
+
+<button onclick="respuesta('r4',true)">Internet</button>
+<button onclick="respuesta('r4',false)">Maquinas de escribir</button>
+
+<div id="r4" class="result"></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- POLITICA -->
+
+<section class="section" id="politica">
+
+<img src="https://elordenmundial.com/wp-content/uploads/2021/09/globalizacion-politica-internacional-economia.jpg" 
+alt="Globalizacion Politica">
+
+<div class="content">
+
+<h2>Globalizacion Politica</h2>
+
+<p>
+La globalizacion politica es el proceso mediante el cual los paises trabajan y toman decisiones en conjunto para resolver problemas mundiales, creando acuerdos y organizaciones internacionales que fortalecen la cooperacion entre naciones.
+</p>
+
+<div class="example">
+<b>Ejemplo:</b> Varios paises se reunen para crear acuerdos sobre el cuidado del medio ambiente.
+</div>
+
+<div class="curioso">
+??? Dato curioso: La Organizacion de las Naciones Unidas (ONU) reune a paises de todo el mundo para buscar soluciones a problemas globales.
+</div>
+
+<br>
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/wz7tdAVXJ6A"></iframe>
+</div>
+
+<div class="quiz">
+
+<h3>Mini Quiz</h3>
+
+<p>¿Que busca la globalizacion politica?</p>
+
+<button onclick="respuesta('r5',true)">Cooperacion internacional</button>
+<button onclick="respuesta('r5',false)">Separacion mundial</button>
+
+<div id="r5" class="result"></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- VENTAJAS -->
+
+<section class="section" id="ventajas">
+
+<img src="https://aprendehistoria.net/wp-content/uploads/2024/07/pexels-olly-3769138.jpg" 
+alt="Ventajas y Desventajas">
+
+<div class="content">
+
+<h2>Ventajas y Desventajas</h2>
+
+<h3>Ventajas</h3>
+
+<ul>
+<li>Mayor acceso a tecnologia.</li>
+<li>Comunicacion rapida.</li>
+<li>Intercambio cultural.</li>
+</ul>
+
+<br>
+
+<h3>Desventajas</h3>
+
+<ul>
+<li>Desigualdad economica.</li>
+<li>Contaminacion.</li>
+<li>Perdida cultural.</li>
+</ul>
+
+<br>
+
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/NIyuoZfNr6k"></iframe>
+</div>
+
+</div>
+</section>
+
+<!-- RECURSOS -->
+
+<section class="section" id="recursos">
+
+<div class="content" style="width:100%;">
+
+<h2>Recursos Visuales</h2>
+
+<h3>Mapa de la Globalizacion</h3>
+
+<img 
+src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" 
+alt="Infografia de la globalizacion"
+style="width:100%; border-radius:15px; object-fit:cover;"
+>
+
+<br><br>
+
+<h3>Linea del Tiempo</h3>
+
+<img src="https://website-assets.studocu.com/img/document_thumbnails/098d41f57f8fb2e80dc8a067f32493cd/thumb_1200_729.png" 
+alt="Linea del tiempo de la globalizacion">
+
+</div>
+
+</section>
+
+<!-- NOTICIAS -->
+
+<section class="section" id="noticias">
+
+<div class="content" style="width:100%;">
+
+<h2>Noticias Actuales</h2>
+
+<div class="news-card">
+<h3>??2026??</h3>
+<p>Una de las noticias mas relevantes ha sido el aumento de la competencia tecnologica y comercial entre potencias como Estados Unidos y China, especialmente por el desarrollo de la inteligencia artificial (IA), que esta transformando la economia mundial y el comercio global.</p>
+</div>
+
+<div class="news-card">
+<h3>??2025??</h3>
+<p>En 2025, destaco el impacto de los nuevos aranceles y tensiones comerciales entre varios paises, lo que genero preocupacion sobre el futuro de la globalizacion y el comercio internacional.</p>
+</div>
+
+<div class="news-card">
+<h3>??2024??</h3>
+<p>En 2024, una de las noticias mas importantes fue el rapido crecimiento de la inteligencia artificial y como esta empezo a cambiar la economia, el trabajo y la comunicacion en todo el mundo.</p>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>Aplicativo Educativo - El mundo en tus manos</p>
+<p>Diseñado para grado 10°</p>
+
+</footer>
+
+<script>
+
+function respuesta(id, correcta){
+
+let resultado = document.getElementById(id);
+
+if(correcta){
+resultado.innerHTML = "? Correcto";
+resultado.style.color = "#00ff95";
+}else{
+resultado.innerHTML = "? Incorrecto";
+resultado.style.color = "#ff5c5c";
+}
+
+}
+
+</script>
+
+</body>
+</html>
